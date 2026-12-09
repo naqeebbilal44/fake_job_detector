@@ -111,4 +111,6 @@ fake-job-detector/
 - Tune the score weights and thresholds on a validation set
 - Add a feedback button so users can correct wrong verdicts
 
-See `VIVA_NOTES.md` for explanations and likely viva questions.
+
+
+
